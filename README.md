@@ -58,3 +58,5 @@ streamlit run app.py
 | `requirements.txt` | Python dependencies |
 
 > Requirement texts in the pop-ups are paraphrased summaries. Open the linked standard to cite the exact wording during the session.
+
+Reviewed by Mahmoud Atwa
