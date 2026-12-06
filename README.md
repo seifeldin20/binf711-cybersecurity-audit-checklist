@@ -13,6 +13,8 @@ An interactive audit checklist used to evaluate the cybersecurity posture of a (
 | Amr Sameh | AVM-01 → AVM-06, IR-01 → IR-03 |
 | Hebatullah Abdelaziz | IR-04 → IR-06, VEN-01 → VEN-06 |
 
+GitHub collaborators: @seifeldin20, @ma7moudatwaa, @vmrhelmy
+
 ## 📋 Scope
 
 - **36 checklist items** (9 per member) across **6 functional domains**:
