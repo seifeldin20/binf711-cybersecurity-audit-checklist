@@ -59,4 +59,4 @@ streamlit run app.py
 
 > Requirement texts in the pop-ups are paraphrased summaries. Open the linked standard to cite the exact wording during the session.
 
-Reviewed by Mahmoud Atwa
+Reviewed by Mahmoud Atwa and Amr Sameh
